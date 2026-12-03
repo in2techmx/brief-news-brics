@@ -5,6 +5,7 @@ window.BRIEFS_DATA = [
   {
     id: "ep-02-apec-shenzhen",
     episode: "Episodio #02",
+    week: "Semana 3",
     yearMonth: "2026-11",
     dateLabel: "18–19 Nov 2026",
     themes: ["china", "brics", "anglosfera", "macro"],
@@ -55,6 +56,7 @@ window.BRIEFS_DATA = [
   {
     id: "ep-01-asean-manila",
     episode: "Episodio #01 · Kickstart",
+    week: "Semana 1",
     yearMonth: "2026-12",
     dateLabel: "01 Dic 2026 (Cumbre 15–18 Nov)",
     themes: ["china", "brics", "anglosfera", "macro"],

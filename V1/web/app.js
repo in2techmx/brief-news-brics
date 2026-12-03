@@ -104,8 +104,8 @@
         (item) => `
       <article class="post-card clickable" data-id="${item.id}" tabindex="0" role="button">
         <div class="post-header">
-          <span>${item.episode}</span>
-          <span>${item.yearMonth} · ${item.dateLabel}</span>
+          <span>${item.yearMonth} · ${item.week || item.episode}</span>
+          <span>${item.dateLabel}</span>
         </div>
         <h2>${item.title}</h2>
         <p class="post-summary">${item.summary}</p>
