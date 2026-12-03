@@ -9,9 +9,18 @@
 <body>
   <div class="container">
     <header>
-      <span class="badge">Observatorio Geopolítico · Telegram + YouTube</span>
-      <h1>Brief News: China y BRICS en el Mundo</h1>
-      <p>
+      <div class="header-top">
+        <span class="badge" id="ui-badge">Observatorio Geopolítico · Telegram + YouTube</span>
+        <div class="lang-switcher" role="group" aria-label="Idioma">
+          <button class="lang-btn active" data-lang="es">ES</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="pt">PT</button>
+        </div>
+      </div>
+      <h1 id="ui-title">Brief News: China y BRICS en el Mundo</h1>
+      <p id="ui-subtitle">
         Análisis semanal contrastando fuentes directas de China, el bloque BRICS+ y su
         contraparte en la Anglosfera.
       </p>
@@ -19,25 +28,59 @@
 
     <section class="controls" aria-label="Filtros de archivo">
       <div class="filter-group">
-        <span class="filter-label">Año-Mes:</span>
+        <span class="filter-label" id="ui-year-month">Año-Mes:</span>
         <select id="month-filter" class="month-select" aria-label="Filtrar por Año-Mes">
-          <option value="all">Todos los meses</option>
+          <option value="all" id="ui-all-months">Todos los meses</option>
         </select>
       </div>
 
       <div class="filter-group" role="group" aria-label="Filtrar por eje temático">
-        <span class="filter-label">Eje:</span>
-        <button class="chip active" data-theme="all">Todos</button>
-        <button class="chip" data-theme="china">Eje China</button>
-        <button class="chip" data-theme="brics">Bloque BRICS+</button>
-        <button class="chip" data-theme="anglosfera">Anglosfera</button>
-        <button class="chip" data-theme="macro">Macro &amp; Divisas</button>
+        <span class="filter-label" id="ui-axis">Eje:</span>
+        <button class="chip active" data-theme="all" id="ui-all">Todos</button>
+        <button class="chip" data-theme="china" id="ui-china">Eje China</button>
+        <button class="chip" data-theme="brics" id="ui-brics">Bloque BRICS+</button>
+        <button class="chip" data-theme="anglosfera" id="ui-anglosfera">Anglosfera</button>
+        <button class="chip" data-theme="macro" id="ui-macro">Macro &amp; Divisas</button>
       </div>
     </section>
 
     <main id="posts" class="posts-grid"></main>
   </div>
 
+  <!-- Modal de detalle de cada tile -->
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar">&times;</button>
+      <div class="post-header" id="modal-meta"></div>
+      <h2 id="modal-title"></h2>
+      <p class="post-summary" id="modal-summary"></p>
+
+      <div class="dual-columns">
+        <div class="col-box">
+          <h3 id="ui-brics-col">🇨🇳🇧🇷 Fuentes China / BRICS</h3>
+          <div id="modal-brics-list" class="source-stack"></div>
+        </div>
+        <div class="col-box">
+          <h3 id="ui-west-col">🇺🇸🇬🇧 Fuentes Occidentales / Anglosfera</h3>
+          <div id="modal-west-list" class="source-stack"></div>
+        </div>
+      </div>
+
+      <div class="narrative-diff">
+        <div class="diff-box converge">
+          <h4 id="ui-convergences">✅ Puntos en los que coinciden</h4>
+          <ul id="modal-convergences"></ul>
+        </div>
+        <div class="diff-box diverge">
+          <h4 id="ui-divergences">⚡ Puntos en los que difieren</h4>
+          <ul id="modal-divergences"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
   <script src="data-briefs.js"></script>
   <script src="app.js"></script>
 </body>
