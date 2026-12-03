@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brief News: China y BRICS en el Mundo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Observatorio Geopolítico · Telegram + YouTube</span>
+      <h1>Brief News: China y BRICS en el Mundo</h1>
+      <p>
+        Análisis semanal contrastando fuentes directas de China, el bloque BRICS+ y su
+        contraparte en la Anglosfera.
+      </p>
+    </header>
+
+    <section class="controls" aria-label="Filtros de archivo">
+      <div class="filter-group">
+        <span class="filter-label">Año-Mes:</span>
+        <select id="month-filter" class="month-select" aria-label="Filtrar por Año-Mes">
+          <option value="all">Todos los meses</option>
+        </select>
+      </div>
+
+      <div class="filter-group" role="group" aria-label="Filtrar por eje temático">
+        <span class="filter-label">Eje:</span>
+        <button class="chip active" data-theme="all">Todos</button>
+        <button class="chip" data-theme="china">Eje China</button>
+        <button class="chip" data-theme="brics">Bloque BRICS+</button>
+        <button class="chip" data-theme="anglosfera">Anglosfera</button>
+        <button class="chip" data-theme="macro">Macro &amp; Divisas</button>
+      </div>
+    </section>
+
+    <main id="posts" class="posts-grid"></main>
+  </div>
+
+  <script src="data-briefs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

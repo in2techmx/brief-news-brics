@@ -1,0 +1,67 @@
+{
+  "project_id": "PROJ-BRIEF-NEWS-BRICS-V1",
+  "project_name": "brief-news-brics",
+  "project_type": "Ecosistema Editorial Multi-Canal (Telegram + YouTube + Web Portal) sobre China, BRICS y Anglosfera",
+  "workspace_path": "C:\\Users\\in2te\\.gemini\\antigravity\\scratch\\brief-news-brics",
+  "last_updated": "2026-12-03T15:02:30.000Z",
+  "status": "IN_PROGRESS",
+  "stages": [
+    {
+      "id": "stage-1",
+      "name": "1. Especificación Funcional (SF) & Arquitectura Temática",
+      "status": "COMPLETED",
+      "description": "Definición de Historias de Usuario (GIVEN/WHEN/THEN), ejes temáticos (China, BRICS, Anglosfera, Macro/Divisas) y estructura V1.",
+      "responsible": "DD (Director de Desarrollo)"
+    },
+    {
+      "id": "stage-2",
+      "name": "2. Contratos de Datos & Recolector RSS",
+      "status": "COMPLETED",
+      "description": "Estructuración de datos JSON/JS compartidos entre Telegram, YouTube y Web, y validación del recolector RSS.",
+      "responsible": "DD & ADS Especialistas"
+    },
+    {
+      "id": "stage-3",
+      "name": "3. Ejecución Vanguard Web & Plantillas Editoriales",
+      "status": "COMPLETED",
+      "description": "Desarrollo del portal temático en V1/web/ con organización inspirada en Odisea y plantillas para Telegram/YouTube.",
+      "responsible": "ADS Frontend & Visual Craft"
+    },
+    {
+      "id": "stage-4",
+      "name": "4. Control por 3 Puertas (Gates 1, 2, 3)",
+      "status": "PENDING",
+      "description": "Gate 1 (Pruebas automatizadas), Gate 2 (Seguridad AS), Gate 3 (Auditoría de rigor AA).",
+      "responsible": "AS-Security & AA-Auditor"
+    },
+    {
+      "id": "stage-5",
+      "name": "5. Entrega & Despliegue en GitHub Pages",
+      "status": "PENDING",
+      "description": "Sello FS-Guardian y despliegue en producción.",
+      "responsible": "FS Guardian (QA)"
+    }
+  ],
+  "assigned_agents": [
+    {
+      "agent_id": "DD",
+      "role": "Director de Desarrollo / Orquestador",
+      "status": "ACTIVE"
+    },
+    {
+      "agent_id": "ADS-Frontend",
+      "role": "Desarrollador Especialista en Web Craft",
+      "status": "PENDING"
+    },
+    {
+      "agent_id": "AS-Security",
+      "role": "Agente de Seguridad (Gate 2)",
+      "status": "PENDING"
+    },
+    {
+      "agent_id": "AA-Auditor",
+      "role": "Agente Auditor (Gate 3)",
+      "status": "PENDING"
+    }
+  ]
+}

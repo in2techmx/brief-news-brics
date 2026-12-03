@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brief News: China y BRICS en el Mundo</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181c24;
+      --text: #e6e8ec;
+      --muted: #9aa4b2;
+      --accent: #d94e41;
+      --border: #262c36;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    header h1 { font-size: 1.9rem; letter-spacing: -0.02em; }
+    header p { color: var(--muted); margin-top: 0.4rem; }
+    .post {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .post-meta {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+    .post h2 { font-size: 1.35rem; margin-bottom: 0.75rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      font-size: 0.92rem;
+    }
+    .box strong { display: block; margin-bottom: 0.35rem; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Brief News: China y BRICS en el Mundo</h1>
+      <p>Análisis semanal contrastando fuentes de China, el bloque BRICS y la Anglosfera.</p>
+    </header>
+
+    <main id="posts">
+      <article class="post">
+        <div class="post-meta">Episodio Semanal #01 · Plantilla Base</div>
+        <h2>Ejemplo: Nuevo eje comercial y pagos en monedas locales</h2>
+        <p>Resumen del episodio publicado en YouTube y sintetizado para lectura rápida.</p>
+        <div class="grid">
+          <div class="box">
+            <strong>🇨🇳 Visión China / BRICS</strong>
+            Enfoque en desdolarización gradual, infraestructura y acuerdos bilaterales.
+          </div>
+          <div class="box">
+            <strong>🇺🇸🇬🇧 Visión Anglosfera</strong>
+            Análisis centrado en riesgos de liquidez, aranceles y respuesta del dólar.
+          </div>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
